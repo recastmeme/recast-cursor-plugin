@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "api": {
+      "url": "https://recast.meme/api/mcp"
+    }
+  }
+}
